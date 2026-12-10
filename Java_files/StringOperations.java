@@ -8,7 +8,7 @@ public class StringOperations {
 		
 		System.out.println(s);
 		
-		 String[] Splitedvalue =s.split("Vijay");
+		 String[] Splitedvalue =s.split("Prajnya");
 		System.out.println(Splitedvalue[0]);
 		System.out.println(Splitedvalue[1]);
 		System.out.println(Splitedvalue[1].trim( ));
