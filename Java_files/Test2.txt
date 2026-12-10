@@ -1,0 +1,12 @@
+ Volume in drive H is SSD Vol 2
+ Volume Serial Number is EEEF-2880
+
+ Directory of H:\My Project\Java_files
+
+10-12-2026  11:37    <DIR>          .
+10-12-2026  11:37    <DIR>          ..
+09-12-2026  16:15               811 StringOperations.class
+03-11-2026  12:38               535 StringOperations.java
+10-12-2026  11:37                 0 Test2.txt
+               3 File(s)          1,346 bytes
+               2 Dir(s)  104,409,513,984 bytes free
